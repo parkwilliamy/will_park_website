@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/index.html"
+        ],
+        "createdAt": "2026-10-27T17:27:50.257Z",
+        "reason": "Claude triage: flagged element is the shared .head-bar masthead, which has 10px top/bottom padding (docs/css/site.css:61-72) and at <=640px drops its bottom rule while nav links get 9px padding (site.css:125-135); headless screenshot shows a clear inset; same finding pre-exists on unchanged r500.html"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/projects/cache-coherence-emulator.html"
+        ],
+        "createdAt": "2026-10-27T17:27:50.347Z",
+        "reason": "Claude triage: flagged element is the shared .head-bar masthead, which has 10px top/bottom padding (docs/css/site.css:61-72) and at <=640px drops its bottom rule while nav links get 9px padding (site.css:125-135); headless screenshot shows a clear inset; same finding pre-exists on unchanged r500.html"
+      }
+    ]
+  }
+}

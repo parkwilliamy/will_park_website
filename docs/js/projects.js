@@ -21,6 +21,16 @@ window.PROJECTS = [
     repo: "https://github.com/parkwilliamy/R500"
   },
   {
+    slug: "cache-coherence-emulator",
+    title: "Cache Coherence Emulator",
+    code: "CACHE COHERENCE EMULATOR",
+    tagline: "Multi-protocol ASIC that models performance tradeoffs between the MSI, MESI, and MOESI coherence protocols.",
+    date: "Sep 2026 – Present",
+    year: 2026,
+    tags: ["ASIC", "SystemVerilog", "Cache Coherence", "GF180"],
+    repo: "https://github.com/parkwilliamy/cache-coherence-sim"
+  },
+  {
     slug: "autonomous-navigation-system",
     title: "Autonomous Navigation System",
     code: "AUTONOMOUS NAVIGATION SYSTEM",
