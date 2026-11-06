@@ -33,6 +33,16 @@
 }
 .subtitle { color: var(--ink-2); margin-top: 8px; max-width: 64ch; }
 
+/* work-in-progress note: dashed outline = in progress (mark-form rule) */
+.wip-note {
+  margin-top: 18px;
+  padding: 12px 16px;
+  border: 1px dashed var(--rule-strong);
+  color: var(--ink-2);
+  letter-spacing: 0.03em;
+}
+.wip-note strong { color: var(--ink); letter-spacing: var(--track); text-transform: uppercase; }
+
 .meta-bar {
   display: flex;
   flex-wrap: wrap;
