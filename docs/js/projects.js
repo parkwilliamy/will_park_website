@@ -14,7 +14,7 @@ window.PROJECTS = [
     code: "R500",
     tagline: "A 32-bit pipelined processor on the Xilinx Artix-7 FPGA.",
     metric: "57 MHz · 1.23 CPI · 96.5% branch prediction accuracy",
-    date: "Jun 2025 – Present",
+    date: "Jun 2025 – Aug 2026",
     year: 2025,
     thumb: "assets/img/r500.png",
     tags: ["FPGA", "Computer Architecture", "Verilog", "RISC-V"],
@@ -25,7 +25,7 @@ window.PROJECTS = [
     title: "Cache Coherence Emulator",
     code: "CACHE COHERENCE EMULATOR",
     tagline: "Multi-protocol ASIC that models performance tradeoffs between the MSI, MESI, and MOESI coherence protocols.",
-    date: "Sep 2026 – Present",
+    date: "Sep 2026 – Dec 2026",
     year: 2026,
     tags: ["ASIC", "SystemVerilog", "Cache Coherence", "GF180"],
     repo: "https://github.com/parkwilliamy/cache-coherence-sim"
